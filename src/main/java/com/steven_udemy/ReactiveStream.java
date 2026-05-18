@@ -14,7 +14,10 @@ public class ReactiveStream <T>{ //Observable o publisher
         this.subscribers.add(subscriber);
         log.info("[Subscribe]" + subscriber.getName());
         //patron chain
-        return this;
+        return this; /*
+        Devuelve este ReactiveStream que en el ejemplo fue creado en Main
+        Permite que se pueda hacer stream.subscribe(sub1).subscribe(sub2) etc.
+        */
     }
 
     public void unsubscribe(Subscriber<T> subscriber){

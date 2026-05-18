@@ -10,7 +10,7 @@ import java.util.stream.Stream;
 @AllArgsConstructor
 public class SubscriberImpl<T> implements Subscriber<T> {
 
-    private final Function<T, String> mapper;
+    private final Function<T, String> mapper;  //Va a permitir operar una funcion lambda para lo que sea que se necesite
 
     private final String name;
 

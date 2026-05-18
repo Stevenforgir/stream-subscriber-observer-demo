@@ -18,8 +18,8 @@ public class Main {
 
         //Se crean los suscriptores
         final Subscriber<String> strSubs1 = new SubscriberImpl<>( //Subscriber de String
-                str -> "Length: " + str.length(),
-                subsName1
+                str -> "Length: " + str.length(), //function
+                subsName1  //name
         );
 
         final Subscriber<String> strSubs2 = new SubscriberImpl<>( //Subscriber de String
